@@ -3,8 +3,8 @@
 <head data-page-node-id="XDnuAPea3GcAuRJVRzASeg">
 <meta charset="utf-8" data-page-node-id="FteRCFyY6UCWuYqVxa5xOW">
 <meta name="viewport" content="width=device-width, initial-scale=1.0" data-page-node-id="Y3aPiQRR4rov2ybpBGgtYh">
-<title>万煜杨 | 设计与内容创作</title>
-<meta name="description" content="万煜杨的个人作品页 —— 设计、内容与数字体验。" data-page-node-id="BAc5W1ao3vr7WU55RPd7aR">
+<title>万煜杨 | 视觉传播 · 内容运营 · 创意策划</title>
+<meta name="description" content="万煜杨（Wan Yuyang）的个人简历与作品集 —— 视觉传播、内容运营、音乐活动策划、品牌营销与艺术项目协调。" data-page-node-id="BAc5W1ao3vr7WU55RPd7aR">
 <style>
   /* ============================================================
      TOKENS
@@ -558,15 +558,22 @@
   }
   .attitude__row h3 { margin: 0 0 4px; font-size: 1.02rem; font-weight: 600; letter-spacing: -0.01em; }
   .attitude__row p { margin: 0; color: var(--ink-soft); font-size: 0.9rem; line-height: 1.65; }
+  .edu-meta {
+    display: inline-block; margin-bottom: 4px;
+    font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--ink-faint);
+  }
+  .edu-degree { color: var(--ink) !important; font-weight: 500; margin-bottom: 2px !important; }
 
   .stats {
-    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 1px; background: var(--line);
     border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
     margin-top: clamp(34px, 5vw, 62px);
   }
   .section--dark .stats { background: var(--line-invert); border-color: var(--line-invert); }
-  .stat { background: var(--paper); padding: 26px 4px 26px 0; }
+  .stat { background: var(--paper); padding: 26px clamp(14px, 2vw, 22px); }
+  .stat:first-child { padding-left: 0; }
   .section--alt .stat { background: var(--paper-2); }
   .section--dark .stat { background: var(--ink); }
   .stat__num {
@@ -681,6 +688,30 @@
   }
   .tagcloud span:hover { background: var(--ink); color: var(--paper); transform: translateY(-3px); }
 
+  /* 获奖荣誉 */
+  .awards { margin-top: clamp(42px, 5vw, 68px); }
+  .awards__head {
+    display: flex; align-items: baseline; justify-content: space-between; gap: 16px;
+    margin-bottom: 16px;
+  }
+  .awards__list { border-top: 1px solid var(--line); }
+  .award-row {
+    display: grid; grid-template-columns: 150px minmax(0, 1fr) auto;
+    gap: 16px; align-items: baseline;
+    padding: 18px 0; border-bottom: 1px solid var(--line);
+    transition: padding-left 0.45s var(--ease);
+  }
+  .award-row:hover { padding-left: 10px; }
+  .award-row__date {
+    font-family: var(--mono); font-size: 11px; letter-spacing: 0.14em;
+    color: var(--ink-faint);
+  }
+  .award-row__title { font-size: 1.02rem; font-weight: 600; letter-spacing: -0.01em; }
+  .award-row__note {
+    font-family: var(--mono); font-size: 11px; letter-spacing: 0.12em;
+    color: var(--ink-soft); text-align: right;
+  }
+
   /* ============================================================
      HORIZONTAL SCROLL (经历)
      ============================================================ */
@@ -701,12 +732,12 @@
   }
   .xcard {
     flex: none;
-    width: clamp(280px, 30vw, 460px);
-    display: flex; flex-direction: column; gap: 18px;
+    width: clamp(300px, 34vw, 490px);
+    display: flex; flex-direction: column; gap: 16px;
   }
   .xcard__media {
     position: relative; overflow: hidden; border-radius: 3px;
-    aspect-ratio: 4 / 3;
+    aspect-ratio: 16 / 10;
     background: linear-gradient(135deg, #1d1f25, #343842);
   }
   .xcard__media img {
@@ -721,11 +752,19 @@
     background: var(--accent); color: var(--ink);
     padding: 6px 10px;
   }
-  .xcard__body h3 { margin: 0 0 8px; font-size: clamp(1.1rem, 1.7vw, 1.5rem); font-weight: 700; letter-spacing: -0.025em; }
-  .xcard__body p { margin: 0; color: rgba(245,243,239,0.62); font-size: 0.94rem; line-height: 1.75; }
+  .xcard__body h3 { margin: 4px 0 8px; font-size: clamp(1.1rem, 1.65vw, 1.45rem); font-weight: 700; letter-spacing: -0.025em; }
+  .xcard__body p { margin: 0; color: rgba(245,243,239,0.68); font-size: 0.9rem; line-height: 1.72; }
+  .xcard__bullets {
+    margin: 8px 0 0; padding-left: 16px;
+    color: rgba(245,243,239,0.68); font-size: 0.87rem; line-height: 1.68;
+  }
+  .xcard__bullets li { margin-bottom: 5px; }
+  .xcard__bullets li:last-child { margin-bottom: 0; }
+  .xcard__bullets strong { color: var(--paper); font-weight: 600; }
   .xcard__idx {
-    font-family: var(--mono); font-size: 10px; letter-spacing: 0.2em;
-    color: rgba(245,243,239,0.45);
+    font-family: var(--mono); font-size: 10px; letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: rgba(245,243,239,0.48);
   }
   .hscroll__foot {
     margin-top: clamp(24px, 4vw, 44px);
@@ -745,11 +784,61 @@
   }
 
   /* ============================================================
+     SELECTED WORKS (精选作品入口)
+     ============================================================ */
+  .works-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(22px, 3vw, 40px);
+  }
+  .wcard {
+    display: flex; flex-direction: column; text-align: left;
+    border-top: 1px solid var(--line); padding-top: 20px;
+    transition: transform 0.5s var(--ease);
+  }
+  .wcard:hover { transform: translateY(-4px); }
+  .wcard__media {
+    position: relative; overflow: hidden; border-radius: 3px;
+    aspect-ratio: 16 / 10; margin-bottom: 16px;
+    background: linear-gradient(135deg, #1d1f25, #343842);
+  }
+  .wcard__media img {
+    width: 100%; height: 100%; object-fit: cover;
+    transition: transform 1.1s var(--ease), filter 0.6s ease;
+    filter: saturate(0.88);
+  }
+  .wcard:hover .wcard__media img { transform: scale(1.05); filter: saturate(1.05); }
+  .wcard__badge {
+    position: absolute; top: 12px; left: 12px;
+    font-family: var(--mono); font-size: 10px; letter-spacing: 0.16em;
+    background: rgba(11,11,12,0.78); color: var(--paper);
+    padding: 5px 10px; border-radius: 2px;
+  }
+  .wcard__meta {
+    display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
+    font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.16em;
+    text-transform: uppercase; color: var(--ink-faint); margin-bottom: 6px;
+  }
+  .wcard h3 {
+    margin: 0 0 8px; font-size: clamp(1.2rem, 2.1vw, 1.75rem);
+    font-weight: 700; letter-spacing: -0.03em; line-height: 1.15;
+  }
+  .wcard h3 i { font-style: italic; font-weight: 400; color: var(--ink-soft); font-size: 0.78em; margin-left: 6px; }
+  .wcard p { margin: 0 0 12px; color: var(--ink-soft); font-size: 0.92rem; line-height: 1.7; }
+  .wcard__cta {
+    margin-top: auto; display: inline-flex; align-items: center; gap: 6px;
+    font-family: var(--mono); font-size: 11px; letter-spacing: 0.16em;
+    text-transform: uppercase; color: var(--ink);
+    border-bottom: 1px solid var(--line-strong); padding-bottom: 3px; width: fit-content;
+    transition: border-color 0.3s ease, gap 0.35s var(--ease);
+  }
+  .wcard:hover .wcard__cta { border-color: var(--ink); gap: 11px; }
+
+  /* ============================================================
      INTEREST / GALLERY
      ============================================================ */
   .interest-grid {
-    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: clamp(16px, 2.5vw, 30px);
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(16px, 2.4vw, 28px);
   }
   .icard { border-top: 1px solid var(--line); padding-top: 20px; }
   .icard__media {
@@ -947,6 +1036,7 @@
     display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
     margin-top: clamp(24px, 3vw, 40px);
   }
+  .footer__cta--sub { margin-top: 16px; }
   .emailbtn {
     display: inline-flex; align-items: center; gap: 14px;
     font-size: clamp(1.05rem, 2.6vw, 2.1rem);
@@ -955,6 +1045,18 @@
     transition: border-color 0.4s ease, color 0.3s ease;
   }
   .emailbtn:hover { border-color: var(--accent); color: var(--accent); }
+  .footer .btn--ghost { color: var(--paper); border-color: var(--line-invert); }
+  .footer .btn--ghost:hover { background: var(--paper); color: var(--ink); border-color: var(--paper); }
+  .phonebtn {
+    display: inline-flex; align-items: center; gap: 12px;
+    font-family: var(--mono);
+    font-size: clamp(0.98rem, 1.8vw, 1.35rem);
+    font-weight: 500; letter-spacing: 0.04em;
+    color: rgba(245,243,239,0.88);
+    padding-bottom: 4px; border-bottom: 1px solid var(--line-invert);
+    transition: border-color 0.4s ease, color 0.3s ease;
+  }
+  .phonebtn:hover { border-color: var(--accent); color: var(--accent); }
   .footer__grid {
     display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 26px;
@@ -1005,9 +1107,14 @@
      ============================================================ */
   @media (max-width: 1080px) {
     .about-grid { grid-template-columns: 1fr; }
+    .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .stat { padding: 22px 16px; }
+    .stat:first-child { padding-left: 16px; }
     .skill-row__head { grid-template-columns: 52px minmax(0, 1fr) 34px; }
     .skill-row__tags { display: none; }
     .skill-row__panel-in { grid-template-columns: 52px minmax(0, 1fr); }
+    .award-row { grid-template-columns: 120px minmax(0, 1fr); }
+    .award-row__note { grid-column: 2; text-align: left; }
   }
 
   @media (max-width: 900px) {
@@ -1015,13 +1122,16 @@
     .nav__links { display: none; }
     .burger { display: grid; }
     .nav__actions .btn { display: none; }
+    .works-grid { grid-template-columns: 1fr; }
     .interest-grid { grid-template-columns: 1fr; }
     .gallery { grid-template-columns: repeat(2, 1fr); }
     .gitem:nth-child(n) { grid-column: span 1; }
     .gitem:nth-child(1), .gitem:nth-child(2) { grid-column: span 2; }
     .footer__grid { grid-template-columns: 1fr; gap: 20px; }
-    .stats { grid-template-columns: 1fr; }
-    .stat { padding: 20px 0; }
+    .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .stat { padding: 20px 14px; }
+    .award-row { grid-template-columns: 1fr; gap: 6px; }
+    .award-row__note { grid-column: 1; }
 
     /* 横向滚动降级为原生滑动 */
     .hscroll { height: auto !important; }
@@ -1076,8 +1186,9 @@
     </a>
     <nav class="nav__links" aria-label="主导航" data-page-node-id="6yGTPg8GzGpKjPj7gReCjE">
       <a class="nav__link" href="#about" data-page-node-id="SDiFr2QjYHCruZvUEAETnl"><span data-page-node-id="Dmpe2nWyaztwOKG0RG1itG">关于我</span></a>
-      <a class="nav__link" href="#skills" data-page-node-id="4BGfP0JvQ7Kq9ue52UgR8I"><span data-page-node-id="NGWt800R0mCCTpBJsZLPLh">能力</span></a>
-      <a class="nav__link" href="#experience" data-page-node-id="jEStcvM2aWZd0pP3mYYueG"><span data-page-node-id="WaMox1E4ZezZXPx9FCoBDs">经历</span></a>
+      <a class="nav__link" href="#skills" data-page-node-id="4BGfP0JvQ7Kq9ue52UgR8I"><span data-page-node-id="NGWt800R0mCCTpBJsZLPLh">能力与荣誉</span></a>
+      <a class="nav__link" href="#experience" data-page-node-id="jEStcvM2aWZd0pP3mYYueG"><span data-page-node-id="WaMox1E4ZezZXPx9FCoBDs">履历</span></a>
+      <a class="nav__link" href="#works"><span>作品</span></a>
       <a class="nav__link" href="#interest" data-page-node-id="WYG8GLLLUGMQ2RX0bIiF6D"><span data-page-node-id="Lw2cTAOut4NMYfj5OSPURm">兴趣</span></a>
     </nav>
     <div class="nav__actions" data-page-node-id="Ot4iuUti70wkn02y11QG4J">
@@ -1091,14 +1202,16 @@
 <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="全站导航" data-page-node-id="MRJ3iB4ilo5v0d03kAGLRR">
   <button class="menu__close" id="menuClose" type="button" aria-label="关闭菜单" data-page-node-id="ABN4BdHG4KhaidsuQszCor">✕</button>
   <ul class="menu__list" data-page-node-id="OaCX6UCoVKYDlEAgICVAtR">
-    <li class="menu__item" data-page-node-id="16JAzQXzMeeDiivE6DQOBT"><a href="#about" data-page-node-id="V3ORi9XjngMPAXTOUMylYX"><small data-page-node-id="mcMLWwJ8AdsHdINdHF260W">01</small> 关于我</a></li>
-    <li class="menu__item" data-page-node-id="HugdFZhHzKC1iYNf8gKw1D"><a href="#skills" data-page-node-id="GX21Be9RZLCGJEJRuewgl9"><small data-page-node-id="IslEijtRHDXl2LCmf2xZdi">02</small> 能力</a></li>
-    <li class="menu__item" data-page-node-id="qfeThBT3DjEqXRogjYBuf6"><a href="#experience" data-page-node-id="TWuOLjF8EOhGhDds9GFc3W"><small data-page-node-id="BZmCPOqU8VbUsbf9N8irMd">03</small> 经历</a></li>
-    <li class="menu__item" data-page-node-id="zy4n5HqHNwGG8x4X2Tr3iI"><a href="#interest" data-page-node-id="CuEQETZhuCuhwbHu7JIaPW"><small data-page-node-id="2JJV4Vc57tixGo8k7ec3Lz">04</small> 兴趣</a></li>
-    <li class="menu__item" data-page-node-id="lB91xZnv7sLqKDS7AWqoSj"><a href="#contact" data-page-node-id="32UkpLERp58N6R6wxMtFYp"><small data-page-node-id="BtqX1oBc0ZfQZz251X1F3f">05</small> 联系我</a></li>
+    <li class="menu__item" data-page-node-id="16JAzQXzMeeDiivE6DQOBT"><a href="#about" data-page-node-id="V3ORi9XjngMPAXTOUMylYX"><small data-page-node-id="mcMLWwJ8AdsHdINdHF260W">01</small> 关于与教育</a></li>
+    <li class="menu__item" data-page-node-id="HugdFZhHzKC1iYNf8gKw1D"><a href="#skills" data-page-node-id="GX21Be9RZLCGJEJRuewgl9"><small data-page-node-id="IslEijtRHDXl2LCmf2xZdi">02</small> 能力与荣誉</a></li>
+    <li class="menu__item" data-page-node-id="qfeThBT3DjEqXRogjYBuf6"><a href="#experience" data-page-node-id="TWuOLjF8EOhGhDds9GFc3W"><small data-page-node-id="BZmCPOqU8VbUsbf9N8irMd">03</small> 实习与校园经历</a></li>
+    <li class="menu__item"><a href="#works"><small>04</small> 精选作品</a></li>
+    <li class="menu__item" data-page-node-id="zy4n5HqHNwGG8x4X2Tr3iI"><a href="#interest" data-page-node-id="CuEQETZhuCuhwbHu7JIaPW"><small data-page-node-id="2JJV4Vc57tixGo8k7ec3Lz">05</small> 兴趣与文化</a></li>
+    <li class="menu__item" data-page-node-id="lB91xZnv7sLqKDS7AWqoSj"><a href="#contact" data-page-node-id="32UkpLERp58N6R6wxMtFYp"><small data-page-node-id="BtqX1oBc0ZfQZz251X1F3f">06</small> 取得联系</a></li>
   </ul>
   <div class="menu__meta" data-page-node-id="wYZYBsinw1NFx5UKrpc69o">
-    <span data-page-node-id="WLCEDsBoIBETOGhg2VFCpx">设计 · 内容 · 数字体验</span>
+    <span data-page-node-id="WLCEDsBoIBETOGhg2VFCpx">视觉传播 · 内容运营 · 音乐活动策划</span>
+    <a href="tel:+8617855303709">+86-17855303709</a>
     <a href="mailto:wanyuyang60@gmail.com" data-page-node-id="k3rXQu0jDQAv9K1ZONSwYx">wanyuyang60@gmail.com</a>
   </div>
 </div>
@@ -1112,25 +1225,26 @@
 
     <div class="hero__in wrap" data-page-node-id="pFrkd5SP9xWZJKdQ6t15Mb">
       <div class="hero__top" data-page-node-id="AEOBUNNZXHjSzfoZkJAqjf">
-        <p class="label label--light" data-page-node-id="Heok4BLvyzoCjz3f4P8TT8"><i data-page-node-id="BTvxFMcsFLodXQvAE6I6pG"></i>Portfolio 2026 / 个人简介</p>
+        <p class="label label--light" data-page-node-id="Heok4BLvyzoCjz3f4P8TT8"><i data-page-node-id="BTvxFMcsFLodXQvAE6I6pG"></i>CV &amp; Portfolio 2026 / 个人简历</p>
         <h1 class="hero__title" data-page-node-id="QbR8tfkyyoFQ5DcHGirjis">
           <span class="mask" data-page-node-id="uImeMGkG636jufyKoCxhPy"><span class="mask__in" data-page-node-id="6NkE77AhchWAKFJtf3xHFs">万煜杨</span></span>
-          <span class="mask" data-page-node-id="FYHUhEkZJ7RgPgxIXULbXr"><span class="mask__in" data-page-node-id="ttceHrviIUNEB4NuQdfQA2">设计与内容创作</span></span>
+          <span class="mask" data-page-node-id="FYHUhEkZJ7RgPgxIXULbXr"><span class="mask__in" data-page-node-id="ttceHrviIUNEB4NuQdfQA2">视觉传播与创意内容</span></span>
         </h1>
         <p class="hero__sub" data-page-node-id="bLekr5D9fgB3kXSf6JrCoF">
-          我专注于设计、内容创作与数字体验，喜欢把想法转化为有温度、有故事的作品。
-          在信息、审美与用户体验之间寻找连接，让复杂的内容变得清晰、有趣、值得停留。
+          有校园内容运营、音乐活动策划及视觉传播经验，对品牌营销、创意内容和艺术项目协调充满热情。
+          本科就读于武汉理工大学平面设计专业，即将赴香港岭南大学攻读艺术、科技与商业理学硕士。
         </p>
         <div class="hero__cta" data-page-node-id="KX08Z1QyhcPaDvwesC0XxT">
-          <a class="btn btn--accent" href="#experience" data-page-node-id="bLVa98SduJpbK89r5GqTy8">查看经历 <span class="btn__arrow" data-page-node-id="59HuZkHF5PzioZIb7M1KVH">→</span></a>
-          <a class="btn btn--ghost" href="#contact" data-page-node-id="vAySHp2O90ti4UOKJVZ7ub">预约交流</a>
+          <a class="btn btn--accent" href="#experience" data-page-node-id="bLVa98SduJpbK89r5GqTy8">查看履历 <span class="btn__arrow" data-page-node-id="59HuZkHF5PzioZIb7M1KVH">→</span></a>
+          <a class="btn btn--ghost" href="#works">浏览作品集</a>
+          <a class="btn btn--ghost" href="#contact" data-page-node-id="vAySHp2O90ti4UOKJVZ7ub">取得联系</a>
         </div>
       </div>
 
       <div class="hero__foot" data-page-node-id="hMIJW6qb6TYpOhh4wUef4T">
         <div class="hero__cap" id="heroCap" data-page-node-id="akMcKRB4JOJggWV17ePswr">
-          <p class="hero__cap-title" data-page-node-id="D6c4RVGnOejfpBMH7SOKeK">视觉与内容设计</p>
-          <p class="hero__cap-cat" data-page-node-id="YSSq8YESZ708LpMmRCTinL">Visual / Content Design</p>
+          <p class="hero__cap-title" data-page-node-id="D6c4RVGnOejfpBMH7SOKeK">福久</p>
+          <p class="hero__cap-cat" data-page-node-id="YSSq8YESZ708LpMmRCTinL">FUJIU</p>
           <button class="hero__view" id="heroView" type="button" aria-haspopup="dialog"><b>01</b>&nbsp;· 福久 — 查看项目 ↗</button>
         </div>
         <div class="hero__dots" id="heroDots" role="tablist" aria-label="首页图片切换" data-page-node-id="7zH5ScFC1pq8bHXtVaGYIK"></div>
@@ -1142,56 +1256,62 @@
   <!-- MARQUEE -->
   <div class="marquee" aria-hidden="true" data-page-node-id="VhX9lHZgtGUrLFDW1ldzUg">
     <div class="marquee__track" id="mq1" data-page-node-id="eDb4UbBa8hXm5r9hrr8w7R">
-      <span data-page-node-id="E5woFwtJ9ZVd8BXIyFRaqQ">Visual Design</span><span data-page-node-id="3xNSlwNUJDBadxk1gYIN9U">Content Strategy</span><span data-page-node-id="wvESMsqBQqHf6sm4wb71uz">Digital Experience</span><span data-page-node-id="hsCbDcZjEphS93Y81nrfXk">Brand Story</span>
-      <span data-page-node-id="gSE8VvsA1j3DOFDu8ySh5R">Visual Design</span><span data-page-node-id="w5YWRwc3pI2GHi5J63WQrS">Content Strategy</span><span data-page-node-id="eLNKoVHsNfKToB09U4ntrb">Digital Experience</span><span data-page-node-id="AExaOWBAP03Rl1xnlRKyH7">Brand Story</span>
+      <span>Visual Communication</span><span>Content Operations</span><span>Music Event Curation</span><span>Brand Marketing</span><span>Arts &amp; Technology</span>
+      <span>Visual Communication</span><span>Content Operations</span><span>Music Event Curation</span><span>Brand Marketing</span><span>Arts &amp; Technology</span>
     </div>
   </div>
 
-  <!-- 01 ABOUT -->
+  <!-- 01 ABOUT & EDUCATION -->
   <section class="section" id="about" data-page-node-id="HrzxHNspBUY9QESg0ZOYjG">
     <div class="wrap" data-page-node-id="4iNEPGpCupij9S6LbY3855">
       <div class="sec-head" data-page-node-id="gb3VoJJ3JWQLvn1ZjH8TQb">
         <div class="sec-head__left" data-page-node-id="SiExOSEIOBBqUvUMjy2NR2">
-          <p class="label" data-page-node-id="CafrClXPLt1uegeMpYmstP">01 — About</p>
-          <h2 data-reveal data-page-node-id="EnS4GCBQ25GJFSA7NCgBMW">关于我</h2>
+          <p class="label" data-page-node-id="CafrClXPLt1uegeMpYmstP">01 — Profile &amp; Education</p>
+          <h2 data-reveal data-page-node-id="EnS4GCBQ25GJFSA7NCgBMW">关于我 &amp; 教育经历</h2>
         </div>
         <div class="sec-head__right" data-page-node-id="GAx0PhiQMzrR0tYFJAfB3a">
-          <p class="sec-head__note" data-reveal style="--d:.08s" data-page-node-id="oAgkFDE2buoPrDF3BFR3LZ">愿意用创意与耐心，把想法落地成有价值的东西。</p>
+          <p class="sec-head__note" data-reveal style="--d:.08s" data-page-node-id="oAgkFDE2buoPrDF3BFR3LZ">兼具平面设计训练、音乐产业研究与跨团队活动落地经验。</p>
         </div>
       </div>
 
       <div class="about-grid" data-page-node-id="RkJlMhroW9DxFmle3p0J0B">
         <div class="prose" data-reveal data-page-node-id="6R0J2udlUJH3aJXPumxCAk">
           <p data-page-node-id="0LQabVO7kGJNUfzFHDjGNZ">
-            我是一名偏创意方向的<strong data-page-node-id="kKfkSvqJ0T1MipMEraOuZm">全栈型内容与设计者</strong>，喜欢在信息、审美与用户体验之间寻找连接。
-            从品牌视觉、页面设计到故事表达，我都热衷于把复杂的内容转化成清晰、有吸引力的呈现方式。
+            我有<strong data-page-node-id="kKfkSvqJ0T1MipMEraOuZm">校园内容运营、音乐活动策划及视觉传播</strong>经验，对<strong>品牌营销、创意内容和艺术项目协调</strong>充满兴趣。
+            在武汉理工大学接受系统平面设计训练后，我将赴香港岭南大学继续探索艺术、科技与商业的跨学科实践。
           </p>
           <p data-page-node-id="323VoWqRj4SyBnqeT1k3yP">
-            我相信好的作品不只靠技术，更依赖理解、沟通和长期积累。每一次合作，我都会先倾听目标，
-            再用设计和表达推动事情往前走 —— 先想清楚为什么，再决定长什么样。
+            从在网易云音乐深度调研中国摇滚音乐产业价值链与平台差异、在知行lab 参与茶饮品牌设计研究，
+            到作为吉他协会会长带领团队实现粉丝三倍增长并落地 20 场草坪音乐活动与 200 人摇滚音乐节，
+            我擅长将文化洞察转化为清晰、有感染力的视觉与内容体验。
           </p>
         </div>
 
         <div class="attitude" data-reveal style="--d:.12s" data-page-node-id="C903HLfIqy9xbugOHfqnRv">
           <div class="attitude__row" data-page-node-id="4KVMrMporxj9t3VdANGYcj">
-            <span class="attitude__idx" data-page-node-id="AypYF6vKo2Z1L09HgWd13H">A</span>
+            <span class="attitude__idx" data-page-node-id="AypYF6vKo2Z1L09HgWd13H">01</span>
             <div data-page-node-id="3Ec8YAvBiiSw0HALHWHrSo">
-              <h3 data-page-node-id="BwWZ0I1hzDY8x4FI8TGr0J">审美驱动</h3>
-              <p data-page-node-id="6PAmQa6ZTByOBEZlX3DSWc">关注结构、色彩与内容的整体节奏，让每一屏都有呼吸感。</p>
+              <span class="edu-meta">2026.09 — 2027.07 · 香港</span>
+              <h3 data-page-node-id="BwWZ0I1hzDY8x4FI8TGr0J">香港岭南大学</h3>
+              <p class="edu-degree">艺术、科技与商业理学硕士</p>
+              <p data-page-node-id="6PAmQa6ZTByOBEZlX3DSWc">Lingnan University · MSc in Arts, Technology &amp; Business</p>
             </div>
           </div>
           <div class="attitude__row" data-page-node-id="NpW7X4clMhmJ6jCcrBaNmV">
-            <span class="attitude__idx" data-page-node-id="bCzDAHff96ip5HkwUzDcdA">B</span>
+            <span class="attitude__idx" data-page-node-id="bCzDAHff96ip5HkwUzDcdA">02</span>
             <div data-page-node-id="E1neLVQU7n9AE7ELpqFxpI">
-              <h3 data-page-node-id="NpORABww4MibV3Y0naP7Yp">问题导向</h3>
-              <p data-page-node-id="0qx1ZFiRSNe5TnvIXj6K4n">从用户需求与业务目标出发拆解问题，而不是先动手做效果。</p>
+              <span class="edu-meta">2022.09 — 2026.06 · 武汉</span>
+              <h3 data-page-node-id="NpORABww4MibV3Y0naP7Yp">武汉理工大学</h3>
+              <p class="edu-degree">平面设计学士学位</p>
+              <p data-page-node-id="0qx1ZFiRSNe5TnvIXj6K4n">Wuhan University of Technology · BA in Graphic Design</p>
             </div>
           </div>
           <div class="attitude__row" data-page-node-id="6qLEL1x3i9FguZgLkfNCNx">
-            <span class="attitude__idx" data-page-node-id="b9YQbKPSOOI94BqdZk71aP">C</span>
+            <span class="attitude__idx" data-page-node-id="b9YQbKPSOOI94BqdZk71aP">03</span>
             <div data-page-node-id="0DmzRZRku7Io7c9zaRJXrw">
-              <h3 data-page-node-id="1et8x7F8gZ0yp17AlyGHtA">持续成长</h3>
-              <p data-page-node-id="91EBhO7A4xBERHDGxA7zoc">通过观察、试错与迭代，不断提升自己的表达能力和判断力。</p>
+              <span class="edu-meta">LANGUAGES &amp; INTERESTS</span>
+              <h3 data-page-node-id="1et8x7F8gZ0yp17AlyGHtA">普通话 · 英语 · 粤语</h3>
+              <p data-page-node-id="91EBhO7A4xBERHDGxA7zoc">三语沟通能力，关注品牌营销、创意内容、艺术项目协调与青年文化。</p>
             </div>
           </div>
         </div>
@@ -1199,81 +1319,123 @@
 
       <div class="stats" data-reveal style="--d:.1s" data-page-node-id="CoWpEhDDk2cpQG26HEb3lh">
         <div class="stat" data-page-node-id="M94zvIDRtNOdH5mgcJECyK">
-          <span class="stat__num" data-page-node-id="g6E9UnNcFk4QRm2Qdj0bWa"><span data-count="5" data-page-node-id="Yu3nI2zQd0muQCc7J0N7mg">0</span><sup data-page-node-id="n7icH7gBUyqh9RUsqaATI8">+</sup></span>
-          <span class="stat__txt" data-page-node-id="hr0LUZEN2VwxGsbi0NE5Dq">年创作经验</span>
+          <span class="stat__num" data-page-node-id="g6E9UnNcFk4QRm2Qdj0bWa"><span data-count="500" data-page-node-id="Yu3nI2zQd0muQCc7J0N7mg">0</span><sup data-page-node-id="n7icH7gBUyqh9RUsqaATI8">+</sup></span>
+          <span class="stat__txt" data-page-node-id="hr0LUZEN2VwxGsbi0NE5Dq">社群新增粉丝（3倍增长）</span>
         </div>
         <div class="stat" data-page-node-id="6hOlCnohVU4MD64L9gN8du">
-          <span class="stat__num" data-page-node-id="b9Ddhg4dMnlaZhuQW0pepE"><span data-count="20" data-page-node-id="CdAQYTnhXFGpHbk6wu53eU">0</span><sup data-page-node-id="LIIW8BDbMSMGdE2gBhfCZq">+</sup></span>
-          <span class="stat__txt" data-page-node-id="CElC60mi2jJbzHIYAEUGB7">项目作品</span>
+          <span class="stat__num" data-page-node-id="b9Ddhg4dMnlaZhuQW0pepE"><span data-count="200" data-page-node-id="CdAQYTnhXFGpHbk6wu53eU">0</span><sup data-page-node-id="LIIW8BDbMSMGdE2gBhfCZq">人</sup></span>
+          <span class="stat__txt" data-page-node-id="CElC60mi2jJbzHIYAEUGB7">协办摇滚音乐节规模</span>
         </div>
         <div class="stat" data-page-node-id="5oXruKrH6HA4KxLfEZGGAL">
-          <span class="stat__num" data-page-node-id="5sgcRB9JreVUbi3SeMjyAp"><span data-count="8" data-page-node-id="MQ4D2rXs9qlAyRRotyRZ4A">0</span></span>
-          <span class="stat__txt" data-page-node-id="9aOF43GkHpo0dkUopSvvQV">领域技能</span>
+          <span class="stat__num" data-page-node-id="5sgcRB9JreVUbi3SeMjyAp"><span data-count="20" data-page-node-id="MQ4D2rXs9qlAyRRotyRZ4A">0</span><sup>场</sup></span>
+          <span class="stat__txt" data-page-node-id="9aOF43GkHpo0dkUopSvvQV">草坪音乐活动统筹</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num"><span data-count="60">0</span><sup>次</sup></span>
+          <span class="stat__txt">校园活动宣传与新闻交付</span>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 02 SKILLS -->
+  <!-- 02 SKILLS & AWARDS -->
   <section class="section section--alt" id="skills" data-page-node-id="5Q46a7PHuJbHZyBeHN4a03">
     <div class="wrap" data-page-node-id="BgaStZc5zpAQexUAVx7FKk">
       <div class="sec-head" data-page-node-id="xiAdZjlqf30WqO5S8iDA0s">
         <div class="sec-head__left" data-page-node-id="JPBVDEc0NXCqrrE5WqZct2">
-          <p class="label" data-page-node-id="HMljrt2KPttanQ6lXCBSZU">02 — Capability</p>
-          <h2 data-reveal data-page-node-id="rHxDhmzzQ6Adr4XckH7QgL">能力</h2>
+          <p class="label" data-page-node-id="HMljrt2KPttanQ6lXCBSZU">02 — Capability &amp; Awards</p>
+          <h2 data-reveal data-page-node-id="rHxDhmzzQ6Adr4XckH7QgL">能力与荣誉</h2>
         </div>
         <div class="sec-head__right" data-page-node-id="nKoCyUpgc0JGlSIlQx3vl5">
-          <p class="sec-head__note" data-reveal style="--d:.08s" data-page-node-id="0wV5Ash5xp5HR5tBjJaOPv">把鼠标移到每一行上看看 —— 点击还能展开细节。</p>
+          <p class="sec-head__note" data-reveal style="--d:.08s" data-page-node-id="0wV5Ash5xp5HR5tBjJaOPv">悬停预览，点击任意一行展开软件工具与实战细节。</p>
         </div>
       </div>
 
       <div class="rowlist" id="skillList" data-page-node-id="6uB4Q6kWiBb16CtgMwDA4K">
-        <div class="skill-row" data-img="https://images.unsplash.com/photo-1544551763-46a013bb70b5?auto=format&fit=crop&w=1200&q=80" data-page-node-id="nrEHfXTz4KVDWK4WQqEmFZ">
+        <div class="skill-row" data-img="assets/sunset-01.jpg" data-page-node-id="nrEHfXTz4KVDWK4WQqEmFZ">
           <button class="skill-row__head" type="button" aria-expanded="false" data-page-node-id="XDsaRlNuyOM6vb71OOeE9v">
             <span class="skill-row__idx" data-page-node-id="ZGGpTTxBLSgppOCBS275xF">01</span>
-            <span class="skill-row__title" data-page-node-id="5ER4D1yYxg2qJ0zMbb6G6q">视觉设计</span>
-            <span class="skill-row__tags" data-page-node-id="QASljnIxulKXF1rC3OA1Qm"><span data-page-node-id="9jnBWCQ0Hm26mNNNsSXxkH">品牌视觉</span><span data-page-node-id="EUDtSQoN5aoIvAfDRR8GU9">版式</span><span data-page-node-id="2TD6eDHjVE84VVoFDEW024">信息架构</span></span>
+            <span class="skill-row__title" data-page-node-id="5ER4D1yYxg2qJ0zMbb6G6q">视觉传播与品牌设计</span>
+            <span class="skill-row__tags" data-page-node-id="QASljnIxulKXF1rC3OA1Qm"><span>Photoshop</span><span>Illustrator</span><span>Figma</span></span>
             <span class="skill-row__ico" aria-hidden="true" data-page-node-id="2bUbndAtgRSxOy44ZuSkcF"></span>
           </button>
           <div class="skill-row__panel" data-page-node-id="Aj8MoSa4FpwpGh16EgM8IF">
             <div class="skill-row__panel-in" data-page-node-id="ILktXtOi0eM8CtZk3kh30w">
-              <p data-page-node-id="I0HvJf7qaza7CkcMnrxyLj">擅长海报、品牌视觉、页面布局与信息架构。习惯先用网格和层级把信息梳理清楚，再决定色彩与细节，让作品在清晰的基础上保持美感。</p>
+              <p data-page-node-id="I0HvJf7qaza7CkcMnrxyLj">平面设计专业科班背景，熟练掌握 Adobe Photoshop、Adobe Illustrator 与 Figma。曾在知行lab 担任助理平面设计师参与茶饮品牌设计研究与分析，并能针对社媒账号、线下海报与校园推广等多场景产出成体系的宣传视觉内容。</p>
             </div>
           </div>
         </div>
 
-        <div class="skill-row" data-img="https://images.unsplash.com/photo-1516321165247-4aa89a48be28?auto=format&fit=crop&w=900&q=80" data-page-node-id="slvARqWZGBq6PtB7xAumIt">
+        <div class="skill-row" data-img="assets/umbrella-01.jpg" data-page-node-id="slvARqWZGBq6PtB7xAumIt">
           <button class="skill-row__head" type="button" aria-expanded="false" data-page-node-id="rxNmJjn6wiNWB8bWfcshuW">
             <span class="skill-row__idx" data-page-node-id="dNja76GgorjGWNQwp1tlOF">02</span>
-            <span class="skill-row__title" data-page-node-id="3WMfdyNdZEEKBKDfzVL1gd">前端实现</span>
-            <span class="skill-row__tags" data-page-node-id="pl2ZWOdHoxxruCdLaUd8HP"><span data-page-node-id="l7J7uHvMuOFTmtYGuvHbV4">HTML5</span><span data-page-node-id="11REGXtU5efHfJmPjyJBaE">CSS3</span><span data-page-node-id="jSUyaC7dPICwh84DCZ7mNX">JavaScript</span></span>
+            <span class="skill-row__title" data-page-node-id="3WMfdyNdZEEKBKDfzVL1gd">动态视觉与数字装置</span>
+            <span class="skill-row__tags" data-page-node-id="pl2ZWOdHoxxruCdLaUd8HP"><span>After Effects</span><span>TouchDesigner</span><span>数据与声音可视化</span></span>
             <span class="skill-row__ico" aria-hidden="true" data-page-node-id="7H4l9HLwnQbSRE8XCFT0Y7"></span>
           </button>
           <div class="skill-row__panel" data-page-node-id="CwOXlUVNrDLogOoITYci0B">
             <div class="skill-row__panel-in" data-page-node-id="zPwbiulAyGo9k9qlSflCBo">
-              <p data-page-node-id="bkTJyz9moyozT2QslhGP4j">熟悉 HTML、CSS、JavaScript，可以把设计稿还原成可交互的响应式页面，也关注动效节奏、可访问性与真实设备上的体验一致性。</p>
+              <p data-page-node-id="bkTJyz9moyozT2QslhGP4j">熟练使用 Adobe After Effects 与 TouchDesigner，擅长将声音、动作与议题数据转译为动态视觉与交互式数字装置（代表作品《福久》《泾县孤峰油布伞》《神经蛹》），以跨媒介方式增强艺术项目的现场感染力。</p>
             </div>
           </div>
         </div>
 
-        <div class="skill-row" data-img="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=80" data-page-node-id="MOK7nslFs9BBHtVBBMIz1g">
+        <div class="skill-row" data-img="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=900&q=80" data-page-node-id="MOK7nslFs9BBHtVBBMIz1g">
           <button class="skill-row__head" type="button" aria-expanded="false" data-page-node-id="hXk6VJERNaDDwhDwQu3tux">
             <span class="skill-row__idx" data-page-node-id="Y0EvypCbfsI3vaDC0ORYcf">03</span>
-            <span class="skill-row__title" data-page-node-id="E2mIeOHIa1k1pIHIBcHeqa">内容创作</span>
-            <span class="skill-row__tags" data-page-node-id="wHVgrQjyllCryAE0sIf2N9"><span data-page-node-id="jcL6CUGDE8eZp0MTdUqVES">品牌故事</span><span data-page-node-id="P4OlyS5XprofUGJb3ojuHX">社媒文案</span><span data-page-node-id="XKLWVDuKnaF8EwmORrsWEA">活动策划</span></span>
+            <span class="skill-row__title" data-page-node-id="E2mIeOHIa1k1pIHIBcHeqa">内容运营与市场分析</span>
+            <span class="skill-row__tags" data-page-node-id="wHVgrQjyllCryAE0sIf2N9"><span>音乐市场报告</span><span>账号增长 3×</span><span>活动文案</span></span>
             <span class="skill-row__ico" aria-hidden="true" data-page-node-id="n4Odd84zTv0KamdCbbEWGD"></span>
           </button>
           <div class="skill-row__panel" data-page-node-id="bQluIPKEnVXfx2ZkrInCSp">
             <div class="skill-row__panel-in" data-page-node-id="iEjTJPACVrQuQLzMIOGobp">
-              <p data-page-node-id="lQCbKfxaUzmmkkNyp95jnN">擅长品牌故事、社媒文案、活动策划和结构化表达。把复杂的观点拆成能被记住的句子，让内容既准确，也具备传播力。</p>
+              <p data-page-node-id="lQCbKfxaUzmmkkNyp95jnN">在网易云音乐线上实习中研究音乐产业价值链、平台商业模式与受众定位差异，并独立撰写中国摇滚音乐市场报告；在校内持续负责官方账号与班级宣传内容运营，具备稳定的周更节奏与社群拉新能力。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-row" data-img="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=900&q=80">
+          <button class="skill-row__head" type="button" aria-expanded="false">
+            <span class="skill-row__idx">04</span>
+            <span class="skill-row__title">音乐活动策划与项目协调</span>
+            <span class="skill-row__tags"><span>20 场草坪音乐会</span><span>200 人音乐节</span><span>15 人团队</span></span>
+            <span class="skill-row__ico" aria-hidden="true"></span>
+          </button>
+          <div class="skill-row__panel">
+            <div class="skill-row__panel-in">
+              <p>作为吉他协会会长与 15 人组织团队高效协作，累计统筹 20 场周五草坪音乐活动并协助策划约 200 人规模的摇滚音乐节，覆盖演出日程编排、多渠道视觉宣发及现场执行支持。</p>
             </div>
           </div>
         </div>
       </div>
 
       <div class="tagcloud" data-reveal data-page-node-id="eLDI8wTDvnc7jHmjHfPFYV">
-        <span data-page-node-id="9E5ynlHsV1VWvuR0YfgOFu">Figma</span><span data-page-node-id="0rZQlDRumwkjpiXFFWfffV">Photoshop</span><span data-page-node-id="Hyg1pLTnkewhEBOhGHKIwC">HTML5</span><span data-page-node-id="UuwPW0MFe2h2J7GxzHkbPe">CSS3</span>
-        <span data-page-node-id="CBOITSVCIgLeQSk1SDNX5I">JavaScript</span><span data-page-node-id="tyLGSBN5C3Lg49JS5GRlgY">品牌策划</span><span data-page-node-id="kZAyh92bp7VN8QAfwSUXXg">用户研究</span><span data-page-node-id="s97XVg2Eau4bdFCEoSPY3K">内容运营</span>
+        <span>Adobe Photoshop</span><span>Adobe Illustrator</span><span>Figma</span><span>Adobe After Effects</span>
+        <span>TouchDesigner</span><span>品牌营销</span><span>内容运营</span><span>市场研究</span>
+        <span>音乐活动策划</span><span>普通话</span><span>英语</span><span>粤语</span>
+      </div>
+
+      <div class="awards" data-reveal style="--d:.08s">
+        <div class="awards__head">
+          <p class="label">Honors &amp; Awards / 获奖荣誉</p>
+        </div>
+        <div class="awards__list">
+          <div class="award-row">
+            <span class="award-row__date">2025.06</span>
+            <span class="award-row__title">全国大学生广告艺术大赛（大广赛）竞赛奖</span>
+            <span class="award-row__note">校级奖项</span>
+          </div>
+          <div class="award-row">
+            <span class="award-row__date">2024 — 2025</span>
+            <span class="award-row__title">优秀学生干部 &amp; 三等奖学金</span>
+            <span class="award-row__note">武汉理工大学</span>
+          </div>
+          <div class="award-row">
+            <span class="award-row__date">2022 — 2024</span>
+            <span class="award-row__title">优秀学生 &amp; 二等奖学金</span>
+            <span class="award-row__note">连续 2 学年（2022–2023、2023–2024）</span>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -1285,10 +1447,10 @@
         <div class="sec-head hscroll__head" style="border-color:var(--line-invert)" data-page-node-id="GZW3fIDwFwWFLxJlRBRGe1">
           <div class="sec-head__left" data-page-node-id="0K9VmyAQow2lvdnLd0e8HV">
             <p class="label" data-page-node-id="bDo954KBZgFocJo33AWuHg">03 — Experience</p>
-            <h2 data-page-node-id="FetMz3IkHuudd6eA1GILV1">经历与成长</h2>
+            <h2 data-page-node-id="FetMz3IkHuudd6eA1GILV1">实习与校园经历</h2>
           </div>
           <div class="sec-head__right" data-page-node-id="lFmCooisOF6ykxACUTmYvp">
-            <p class="sec-head__note" data-page-node-id="FgihBm8AZUDV28IjsCOPfb">保持向下滚动，卡片会横向展开。</p>
+            <p class="sec-head__note" data-page-node-id="FgihBm8AZUDV28IjsCOPfb">向下滚动横向浏览 4 段实战履历（2 段实习 + 2 段校园经历）。</p>
           </div>
         </div>
       </div>
@@ -1297,37 +1459,63 @@
         <div class="hscroll__track" id="hTrack" data-page-node-id="jqaOoDLZ3y8e7opgTxf2KH">
           <article class="xcard" data-page-node-id="Kvwe575xXBKizF5f3HV5M7">
             <div class="xcard__media" data-page-node-id="Gp64qc8qgNEkjCGsqy0dca">
-              <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=80" alt="个人品牌与内容创作" loading="lazy" decoding="async" data-page-node-id="i1pZSF8U304GA49RWUz6w3">
-              <span class="xcard__year" data-page-node-id="V0Nm86OEWbU7Sh3DPzUU2o">2024 — 现在</span>
+              <img src="https://images.unsplash.com/photo-1558160074-4d7d8bdf4256?auto=format&fit=crop&w=1200&q=80" alt="知行lab 茶饮品牌设计研究" loading="lazy" decoding="async" data-page-node-id="i1pZSF8U304GA49RWUz6w3">
+              <span class="xcard__year" data-page-node-id="V0Nm86OEWbU7Sh3DPzUU2o">2026.03 — 2026.04</span>
             </div>
             <div class="xcard__body" data-page-node-id="2nP2Vi8ThGVwFe8RlbfpEm">
-              <span class="xcard__idx" data-page-node-id="dtWa6ollBsdq86xVVOkhf9">01 / 03</span>
-              <h3 data-page-node-id="F2CnHFQuiBnF9JLk24lI3a">个人品牌与内容创作者</h3>
-              <p data-page-node-id="Ypj0LzIApasqC606e2lFUn">持续输出设计、创意与内容作品，围绕品牌表达和用户认知做长期积累，同时保持自己的节奏与风格。</p>
+              <span class="xcard__idx" data-page-node-id="dtWa6ollBsdq86xVVOkhf9">01 / 04 · 实习经历 · 湖北省武汉市</span>
+              <h3 data-page-node-id="F2CnHFQuiBnF9JLk24lI3a">知行lab · 助理平面设计师</h3>
+              <ul class="xcard__bullets">
+                <li>担任<strong>助理平面设计师</strong>，深度参与新式茶饮品牌设计的前期研究与视觉分析。</li>
+                <li>结合消费场景与竞品案例，协助团队梳理品牌调性与平面视觉延展方向。</li>
+              </ul>
             </div>
           </article>
 
           <article class="xcard" data-page-node-id="WkuyoOQ0jpQblJr9fwfvFg">
             <div class="xcard__media" data-page-node-id="ZUxJcWjBcGkgJcdisbZ1Dj">
-              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80" alt="视觉与传播工作" loading="lazy" decoding="async" data-page-node-id="BeDBZQC6Zf5RTN4c7cDpuB">
-              <span class="xcard__year" data-page-node-id="C9KiLW5T9Ivomt4nkT7AjA">2022 — 2024</span>
+              <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1200&q=80" alt="网易云音乐 线上实习" loading="lazy" decoding="async" data-page-node-id="BeDBZQC6Zf5RTN4c7cDpuB">
+              <span class="xcard__year" data-page-node-id="C9KiLW5T9Ivomt4nkT7AjA">2025.07 — 2025.08</span>
             </div>
             <div class="xcard__body" data-page-node-id="y60ZZmM7am8vFRYIsKWJOl">
-              <span class="xcard__idx" data-page-node-id="yH2qnkmhcHCcgj1w0NpooS">02 / 03</span>
-              <h3 data-page-node-id="imv0N1FEFecUv3ADafCPLl">视觉与传播工作</h3>
-              <p data-page-node-id="q8q5Pj2SwCzaXV3NelaUoW">负责品牌视觉、活动内容和社媒传播，从策划到落地全程参与，持续提升作品的落地效率与传播效果。</p>
+              <span class="xcard__idx" data-page-node-id="yH2qnkmhcHCcgj1w0NpooS">02 / 04 · 线上实习</span>
+              <h3 data-page-node-id="imv0N1FEFecUv3ADafCPLl">网易云音乐 · 音乐产业与市场研究</h3>
+              <ul class="xcard__bullets">
+                <li>研究音乐产业价值链及平台与上游合作伙伴关系，撰写<strong>《中国摇滚音乐市场报告》</strong>。</li>
+                <li>对比主流音乐平台在受众定位、内容供给与商业模式上的差异，支撑市场分析。</li>
+                <li>梳理大陆及台湾摇滚艺术家生态，总结受众、内容定位与潜在音乐推广机会建议。</li>
+              </ul>
             </div>
           </article>
 
           <article class="xcard" data-page-node-id="8BITY62T2iKtU2gmGRuDGt">
             <div class="xcard__media" data-page-node-id="oQnwF9K8CABO3qeoBv7sfo">
-              <img src="https://images.unsplash.com/photo-1493397212122-2b85dda8106b?auto=format&fit=crop&w=1200&q=80" alt="设计与前端学习阶段" loading="lazy" decoding="async" data-page-node-id="dskmM4GosCY5B0qqPYcCA6">
-              <span class="xcard__year" data-page-node-id="R3xuj6MbJ3bE2tC68xXzH2">2020 — 2022</span>
+              <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=1200&q=80" alt="吉他协会 会长" loading="lazy" decoding="async" data-page-node-id="dskmM4GosCY5B0qqPYcCA6">
+              <span class="xcard__year" data-page-node-id="R3xuj6MbJ3bE2tC68xXzH2">2024.09 — 2025.07</span>
             </div>
             <div class="xcard__body" data-page-node-id="3K58BnCsXKigV8VX9ZBvwl">
-              <span class="xcard__idx" data-page-node-id="NTV09ZlZtuMM7PRcmJp1uj">03 / 03</span>
-              <h3 data-page-node-id="WmGDGRugmqFcoW8iAFYFlZ">设计与前端学习阶段</h3>
-              <p data-page-node-id="B1MlROQszprN2ykmUYwXGN">从响应式页面和视觉设计入门，逐步建立系统思维与创作习惯，也开始把「做完」变成「做透」。</p>
+              <span class="xcard__idx" data-page-node-id="NTV09ZlZtuMM7PRcmJp1uj">03 / 04 · 校园经历</span>
+              <h3 data-page-node-id="WmGDGRugmqFcoW8iAFYFlZ">吉他协会 · 会长</h3>
+              <ul class="xcard__bullets">
+                <li>管理官方账号与周更日程（周均 3 篇文案/音乐内容，任内发布 6 篇深度原创专题），社群粉丝<strong>增长三倍（+500）</strong>。</li>
+                <li>与 15 人团队协调 <strong>20 场周五草坪音乐活动</strong>，并协助策划约 <strong>200 人</strong>参加的摇滚音乐节。</li>
+                <li>为音乐活动制作 <strong>4 种格式</strong>宣传视觉内容，覆盖账号发布、海报及校园推广。</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="xcard">
+            <div class="xcard__media">
+              <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=80" alt="班级宣传委员" loading="lazy" decoding="async">
+              <span class="xcard__year">2023.09 — 2026.06</span>
+            </div>
+            <div class="xcard__body">
+              <span class="xcard__idx">04 / 04 · 校园经历</span>
+              <h3>班级宣传委员</h3>
+              <ul class="xcard__bullets">
+                <li>持续制作演示文稿与活动新闻更新，高效向班级同学传达校内外活动信息。</li>
+                <li>累计为 <strong>60 个校园活动</strong>交付 <strong>50 份演示文稿</strong>与 <strong>60 条新闻更新</strong>，服务全班 23 名同学及时掌握日程与参与详情。</li>
+              </ul>
             </div>
           </article>
         </div>
@@ -1340,57 +1528,126 @@
     </div>
   </section>
 
-  <!-- 04 INTEREST -->
+  <!-- 04 SELECTED WORKS -->
+  <section class="section section--alt" id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-head__left">
+          <p class="label">04 — Selected Works</p>
+          <h2 data-reveal>精选作品集</h2>
+        </div>
+        <div class="sec-head__right">
+          <p class="sec-head__note" data-reveal style="--d:.08s">点击任意项目卡片，打开完整图文展板与创作过程。</p>
+        </div>
+      </div>
+
+      <div class="works-grid">
+        <button class="wcard" type="button" data-pv="pvFujiu" data-reveal>
+          <div class="wcard__media">
+            <img src="assets/fujiu-01.jpg" alt="福久 fujiiu 项目封面" loading="lazy" decoding="async">
+            <span class="wcard__badge">01 / 04</span>
+          </div>
+          <div class="wcard__meta"><span>Data Visualization · Installation</span><span>2024.09 — 2025.06</span></div>
+          <h3>福久 <i>fujiiu</i></h3>
+          <p>聚焦长江江豚生存困境，结合数据可视化、声音视觉化与实体装置，将航运噪声对声呐系统的干扰转译为可感知的视觉语言。</p>
+          <span class="wcard__cta">查看完整项目 ↗</span>
+        </button>
+
+        <button class="wcard" type="button" data-pv="pvNeuro" data-reveal style="--d:.08s">
+          <div class="wcard__media">
+            <img src="assets/neuro-01.jpg" alt="神经蛹 Neuro Chrysalis 项目封面" loading="lazy" decoding="async">
+            <span class="wcard__badge">02 / 04</span>
+          </div>
+          <div class="wcard__meta"><span>Web · VR Game &amp; Device · Group</span><span>2025.09 — 2026.08</span></div>
+          <h3>神经蛹 <i>Neuro Chrysalis</i></h3>
+          <p>面向昆虫恐惧症人群的团队共情设计项目，通过网站、VR 游戏与体感设备组合，帮助公众理解并正视恐惧症患者的真实体验。</p>
+          <span class="wcard__cta">查看完整项目 ↗</span>
+        </button>
+
+        <button class="wcard" type="button" data-pv="pvUmbrella" data-reveal>
+          <div class="wcard__media">
+            <img src="assets/umbrella-01.jpg" alt="泾县孤峰油布伞 项目封面" loading="lazy" decoding="async">
+            <span class="wcard__badge">03 / 04</span>
+          </div>
+          <div class="wcard__meta"><span>Data Viz · Digital Installation</span><span>Individual Work</span></div>
+          <h3>泾县孤峰油布伞 <i>Oilcloth Umbrella</i></h3>
+          <p>以安徽泾县孤峰油布伞非遗技艺为核心，结合声音与动作交互装置，让敲击伞面化作流动光影，重现传统手工艺的温度。</p>
+          <span class="wcard__cta">查看完整项目 ↗</span>
+        </button>
+
+        <button class="wcard" type="button" data-pv="pvSunset" data-reveal style="--d:.08s">
+          <div class="wcard__media">
+            <img src="assets/sunset-01.jpg" alt="夕阳骑士 Sunset Riders 项目封面" loading="lazy" decoding="async">
+            <span class="wcard__badge">04 / 04</span>
+          </div>
+          <div class="wcard__meta"><span>Brand Design · Individual</span><span>2024.09 — 2024.12</span></div>
+          <h3>夕阳骑士 <i>Sunset Riders</i></h3>
+          <p>专为「银发骑行」群体打造的摩托车旅行 App 品牌设计，通过个人版与子女远程监护版守护老年人的自由骑行与出行安全。</p>
+          <span class="wcard__cta">查看完整项目 ↗</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 INTEREST -->
   <section class="section" id="interest" data-page-node-id="ZBwwdzgwCUgGgXH3k2VBrJ">
     <div class="wrap" data-page-node-id="feE0mEQwUpDvQdobsfifE0">
       <div class="sec-head" data-page-node-id="mTeYpHQVnXz0phvT8BhUYy">
         <div class="sec-head__left" data-page-node-id="jppIalpGI3GYz2LOfzWABf">
-          <p class="label" data-page-node-id="mdXWpREMrzv2thrUfqKPxX">04 — Life</p>
-          <h2 data-reveal data-page-node-id="LXMGriBFh4FOoc9KmOs0oc">兴趣与生活</h2>
+          <p class="label" data-page-node-id="mdXWpREMrzv2thrUfqKPxX">05 — Interests &amp; Culture</p>
+          <h2 data-reveal data-page-node-id="LXMGriBFh4FOoc9KmOs0oc">兴趣与文化观察</h2>
         </div>
         <div class="sec-head__right" data-page-node-id="qIWdpv3kCEk0uwDPWgpyxS">
-          <p class="sec-head__note" data-reveal style="--d:.08s" data-page-node-id="iM7mYfUcdFnf05IKGMzpgg">在日常中保持好奇心，也在作品里保留温度。</p>
+          <p class="sec-head__note" data-reveal style="--d:.08s" data-page-node-id="iM7mYfUcdFnf05IKGMzpgg">从独立音乐、青年文化到日常运动，持续为品牌与内容创作汲取灵感。</p>
         </div>
       </div>
 
       <div class="interest-grid" data-page-node-id="fqntkDO1Kg22J1Qc3strTy">
         <article class="icard" data-reveal data-page-node-id="6JXqGkVQunbmeO1LMml0vu">
           <div class="icard__media" data-page-node-id="jEWfXsBtP7VwYBUAQSeb38">
-            <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=1200&q=80" alt="旅行与记录" loading="lazy" decoding="async" data-page-node-id="oZrFNb6dYB73KzN5PoOVFI">
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1200&q=80" alt="独立音乐" loading="lazy" decoding="async" data-page-node-id="oZrFNb6dYB73KzN5PoOVFI">
           </div>
-          <h3 data-page-node-id="uYGzXnXXBqIVD5Jy6rn9Qr">旅行与记录</h3>
-          <p data-page-node-id="lHDwCrk7HLKKJWHU2aCHF0">喜欢走进不同的城市，用照片和笔记记录光影、风景与人的情绪。看过的东西，最后都会回到作品里。</p>
+          <h3 data-page-node-id="uYGzXnXXBqIVD5Jy6rn9Qr">独立音乐</h3>
+          <p data-page-node-id="lHDwCrk7HLKKJWHU2aCHF0">长期关注大陆及台湾摇滚与独立音乐场景，既热爱现场演出与乐队文化，也擅长把对音乐的热情转化为市场分析、专题内容与线下音乐活动。</p>
         </article>
 
-        <article class="icard" data-reveal style="--d:.1s" data-page-node-id="TCBoqmUBLGLJGht4mOVYMA">
+        <article class="icard" data-reveal style="--d:.08s" data-page-node-id="TCBoqmUBLGLJGht4mOVYMA">
           <div class="icard__media" data-page-node-id="P0SHcqfbolXkmxKprvjeHL">
-            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80" alt="阅读与思考" loading="lazy" decoding="async" data-page-node-id="ks5qO9MzyTceHRdOhG6R6O">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=1200&q=80" alt="青年文化" loading="lazy" decoding="async" data-page-node-id="ks5qO9MzyTceHRdOhG6R6O">
           </div>
-          <h3 data-page-node-id="MxEBAliSJECQjC4oM7OGmc">阅读与思考</h3>
-          <p data-page-node-id="4vWJXmG5ZCF6DQXus35kfs">热衷阅读人文与科技类内容，关注人与生活方式的连接与变化，也享受把想法写成句子的过程。</p>
+          <h3 data-page-node-id="MxEBAliSJECQjC4oM7OGmc">青年文化</h3>
+          <p data-page-node-id="4vWJXmG5ZCF6DQXus35kfs">保持对青年生活方式、潮流消费品牌与当代视觉文化的敏锐观察，热衷研究内容社群如何连接年轻人并形成真实的文化认同。</p>
+        </article>
+
+        <article class="icard" data-reveal style="--d:.16s">
+          <div class="icard__media">
+            <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=1200&q=80" alt="运动" loading="lazy" decoding="async">
+          </div>
+          <h3>运动</h3>
+          <p>通过规律运动维持饱满的精力与节奏感，在坚持与团队协作中打磨抗压能力，让日常的活力反哺每一次创意策划与现场执行。</p>
         </article>
       </div>
 
       <div class="gallery" id="gallery" data-reveal data-page-node-id="udCoyrgABtkRObTA3ayaYd">
-        <button class="gitem" type="button" data-full="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=2000&q=85" data-page-node-id="XqoALASm67PaB1To1YFAD6">
-          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1000&q=80" alt="山间清晨" loading="lazy" decoding="async" data-page-node-id="6Yf5DsHM8dX8GUNrFBSexM">
-          <span class="gitem__cap" data-page-node-id="AKWRa3W0vfAlOD9W0ExaDA">山间清晨 / 旅行记录</span>
+        <button class="gitem" type="button" data-full="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=2000&q=85" data-page-node-id="XqoALASm67PaB1To1YFAD6">
+          <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=1000&q=80" alt="独立音乐现场" loading="lazy" decoding="async" data-page-node-id="6Yf5DsHM8dX8GUNrFBSexM">
+          <span class="gitem__cap" data-page-node-id="AKWRa3W0vfAlOD9W0ExaDA">独立音乐 / 演出现场与声音情绪</span>
         </button>
         <button class="gitem" type="button" data-full="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=2000&q=85" data-page-node-id="Za1KpfuMlC8Bgdc9ENI5oH">
-          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=1000&q=80" alt="城市街道" loading="lazy" decoding="async" data-page-node-id="ahPp3IGxfhWNEcyvnLC0xY">
-          <span class="gitem__cap" data-page-node-id="Whc3oVIvE1JccL2pOgSR2k">城市街头 / 观察</span>
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=1000&q=80" alt="青年文化与城市观察" loading="lazy" decoding="async" data-page-node-id="ahPp3IGxfhWNEcyvnLC0xY">
+          <span class="gitem__cap" data-page-node-id="Whc3oVIvE1JccL2pOgSR2k">青年文化 / 城市街头观察</span>
         </button>
         <button class="gitem" type="button" data-full="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=2000&q=85" data-page-node-id="r0bSKBt7WltZt5NgjW3ogw">
-          <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1000&q=80" alt="建筑与结构" loading="lazy" decoding="async" data-page-node-id="5jZ4rJRS9Rg5MTgqPqnOX0">
-          <span class="gitem__cap" data-page-node-id="TCErF9GhmCvbTOfAEroN5B">建筑与结构 / 灵感</span>
+          <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1000&q=80" alt="视觉结构与空间" loading="lazy" decoding="async" data-page-node-id="5jZ4rJRS9Rg5MTgqPqnOX0">
+          <span class="gitem__cap" data-page-node-id="TCErF9GhmCvbTOfAEroN5B">建筑与结构 / 平面版式灵感</span>
         </button>
-        <button class="gitem" type="button" data-full="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=2000&q=85" data-page-node-id="QPLEcuuts6HnsBlvkdHz0M">
-          <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=1000&q=80" alt="代码与实现" loading="lazy" decoding="async" data-page-node-id="HzOfjq0XNnIscSju0Ve8vE">
-          <span class="gitem__cap" data-page-node-id="Dp3WqLcHqY8oy3VfjzTOxf">代码与实现 / 前端</span>
+        <button class="gitem" type="button" data-full="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=2000&q=85" data-page-node-id="QPLEcuuts6HnsBlvkdHz0M">
+          <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=1000&q=80" alt="日常运动与节奏" loading="lazy" decoding="async" data-page-node-id="HzOfjq0XNnIscSju0Ve8vE">
+          <span class="gitem__cap" data-page-node-id="Dp3WqLcHqY8oy3VfjzTOxf">运动 / 保持节奏与活力</span>
         </button>
-        <button class="gitem" type="button" data-full="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=2000&q=85" data-page-node-id="aFOT8AlxrcFyLw8zUX1Kcs">
-          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=1000&q=80" alt="人像练习" loading="lazy" decoding="async" data-page-node-id="nIEPepsoSyqxjwwXEzffLl">
-          <span class="gitem__cap" data-page-node-id="PY2n4U18Y8Yz3fPbHeD0Mu">人像练习 / 视觉</span>
+        <button class="gitem" type="button" data-full="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=2000&q=85" data-page-node-id="aFOT8AlxrcFyLw8zUX1Kcs">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1000&q=80" alt="自然光影与视觉采集" loading="lazy" decoding="async" data-page-node-id="nIEPepsoSyqxjwwXEzffLl">
+          <span class="gitem__cap" data-page-node-id="PY2n4U18Y8Yz3fPbHeD0Mu">自然光影 / 视觉灵感采集</span>
         </button>
       </div>
     </div>
@@ -1399,8 +1656,8 @@
   <!-- MARQUEE (accent) -->
   <div class="marquee marquee--accent marquee--rev" aria-hidden="true" data-page-node-id="dypzBS28q8Ecq2uGJv1XfG">
     <div class="marquee__track" id="mq2" data-page-node-id="G7UdiyEfI5tGYfYv6qXUpO">
-      <span data-page-node-id="9bXpPWKpZrKQXBqMIBxxAq">Let's Talk</span><span data-page-node-id="RVmHhWj0kxwMBsb5uOy1Cj">一起把故事做得更好</span><span data-page-node-id="BwTMBbLSstSywCUTNBfj9k">Let's Talk</span><span data-page-node-id="5wHB5VVHL1RMBePiFfRq3C">一起把故事做得更好</span>
-      <span data-page-node-id="qIqvgNJEPfyQB3zs9nW5hm">Let's Talk</span><span data-page-node-id="oZ9ANda3pxplwnbqZ6UfQq">一起把故事做得更好</span><span data-page-node-id="wZRisiUbh20q32YK43hhGS">Let's Talk</span><span data-page-node-id="V4UHf5hME6EkPBlmLnnqU5">一起把故事做得更好</span>
+      <span>Let's Talk</span><span>品牌营销 · 创意内容 · 艺术项目协调</span><span>Let's Talk</span><span>品牌营销 · 创意内容 · 艺术项目协调</span>
+      <span>Let's Talk</span><span>品牌营销 · 创意内容 · 艺术项目协调</span><span>Let's Talk</span><span>品牌营销 · 创意内容 · 艺术项目协调</span>
     </div>
   </div>
 
@@ -1409,32 +1666,37 @@
 <!-- FOOTER / CONTACT -->
 <footer class="footer" id="contact" data-page-node-id="0eIWGnB5zUHJCoKSQztD2C">
   <div class="wrap" data-page-node-id="IPg0xs3yAhoSGuzNh8QblL">
-    <p class="label label--light" data-reveal data-page-node-id="f4VP1vM4aVPJYPruwqj1zm">05 — Contact</p>
-    <h2 class="footer__big" data-reveal style="--d:.06s" data-page-node-id="YuYXqzYdJLCxQpL1pgACRq">保持联系</h2>
+    <p class="label label--light" data-reveal data-page-node-id="f4VP1vM4aVPJYPruwqj1zm">06 — Contact</p>
+    <h2 class="footer__big" data-reveal style="--d:.06s" data-page-node-id="YuYXqzYdJLCxQpL1pgACRq">取得联系</h2>
 
     <div class="footer__cta" data-reveal style="--d:.12s" data-page-node-id="BoADwkjsPioxDpS6kc29nb">
       <a class="emailbtn" href="mailto:wanyuyang60@gmail.com" data-page-node-id="Rv2afFz31Ao46HWGUuJsIB">wanyuyang60@gmail.com</a>
       <button class="btn btn--accent" type="button" id="copyBtn" data-page-node-id="ahEq9bluqoYOzbG2iCDVV9">复制邮箱 <span class="btn__arrow" data-page-node-id="8at1t7p8kLPqN4O8z1cr72">⧉</span></button>
     </div>
 
+    <div class="footer__cta footer__cta--sub" data-reveal style="--d:.16s">
+      <a class="phonebtn" href="tel:+8617855303709">+86-17855303709</a>
+      <button class="btn btn--ghost" type="button" id="copyPhoneBtn">复制电话 <span class="btn__arrow">⧉</span></button>
+    </div>
+
     <div class="footer__grid" data-page-node-id="nc8xXDyFcA1aA8fhNBZzir">
       <div data-page-node-id="tHgRCuGwgGypFXIBntYeR3">
-        <h4 data-page-node-id="x1XPngyi9Km8nP9O1mrLcF">Currently</h4>
-        <p data-page-node-id="Lg4BYM0NZlfNlI1ZS78uBN">开放设计与内容方向的合作<br data-page-node-id="ylUrhmuMjXFE4LkJJG7xmD">以及长期项目的机会</p>
+        <h4 data-page-node-id="x1XPngyi9Km8nP9O1mrLcF">Education</h4>
+        <p data-page-node-id="Lg4BYM0NZlfNlI1ZS78uBN">武汉理工大学 · 平面设计学士 (2022–2026)<br data-page-node-id="ylUrhmuMjXFE4LkJJG7xmD">香港岭南大学 · 艺术、科技与商业硕士 (2026–2027)</p>
       </div>
       <div data-page-node-id="VoeZ5EX7Gr4ejnNdZYzXdH">
         <h4 data-page-node-id="2vqkflM5Ba2DIVvNfZxEsP">Focus</h4>
-        <p data-page-node-id="IUslnQ5d4vqJ2JQojKbNDj">视觉设计 / 前端实现<br data-page-node-id="WHOeqjJCkVsMDkc8FTf0X9">内容策划 / 品牌表达</p>
+        <p data-page-node-id="IUslnQ5d4vqJ2JQojKbNDj">品牌营销 · 创意内容运营<br data-page-node-id="WHOeqjJCkVsMDkc8FTf0X9">视觉传播 · 音乐与艺术项目协调</p>
       </div>
       <div data-page-node-id="oOdx4F7wn6I8LRsAjk1o9E">
-        <h4 data-page-node-id="nYelpJgJulw63lCjZt5qNf">Location</h4>
-        <p data-page-node-id="fzTGM89xGXjDXGygCEAUJD">中国 · 可远程协作<br data-page-node-id="kXsRGX9a3EQdOVUGzBPjlx">邮件通常 24 小时内回复</p>
+        <h4 data-page-node-id="nYelpJgJulw63lCjZt5qNf">Location &amp; Languages</h4>
+        <p data-page-node-id="fzTGM89xGXjDXGygCEAUJD">武汉 · 香港 · 支持远程协作<br data-page-node-id="kXsRGX9a3EQdOVUGzBPjlx">普通话 · 英语 · 粤语</p>
       </div>
     </div>
 
     <div class="footer__bar" data-page-node-id="ObC4aEYANxTVSZIm6R9pHD">
       <span data-page-node-id="WJnBgAkCKzayeqhQgzGSu8">© <span id="year" data-page-node-id="XVXnNqDzEC9tmchWnsd1w2">2026</span> 万煜杨 · Wan Yuyang</span>
-      <span data-page-node-id="EcFtYSShj7MycBlL0DHf4E">生活与创作并行</span>
+      <span data-page-node-id="EcFtYSShj7MycBlL0DHf4E">视觉传播 · 创意内容 · 艺术项目协调</span>
       <a href="#top" data-page-node-id="7tBCSfWkM1UxAoF6k5XPg8">回到顶部 ↑</a>
     </div>
   </div>
@@ -2210,7 +2472,7 @@
     [].slice.call(doc.querySelectorAll("a, button")).forEach(function (el) {
       el.addEventListener("mouseenter", function () {
         cursor.classList.add("is-big");
-        cursorTxt.textContent = (el.classList.contains("gitem") || el.classList.contains("skill-row__head")) ? "View" : "Go";
+        cursorTxt.textContent = (el.classList.contains("gitem") || el.classList.contains("skill-row__head") || el.classList.contains("wcard")) ? "View" : "Go";
       });
       el.addEventListener("mouseleave", function () {
         cursor.classList.remove("is-big");
@@ -2219,9 +2481,10 @@
   }
 
   /* ---------------------------------------------------------
-     10. 复制邮箱
+     10. 复制邮箱与电话
      --------------------------------------------------------- */
   var copyBtn = doc.getElementById("copyBtn");
+  var copyPhoneBtn = doc.getElementById("copyPhoneBtn");
   var toast = doc.getElementById("toast");
   var toastTimer = null;
   function showToast(msg) {
@@ -2230,23 +2493,32 @@
     if (toastTimer) clearTimeout(toastTimer);
     toastTimer = setTimeout(function () { toast.classList.remove("is-on"); }, 2200);
   }
-  copyBtn.addEventListener("click", function () {
-    var mail = "wanyuyang60@gmail.com";
-    function done() { showToast("已复制：" + mail); }
+  function copyText(text, label) {
+    function done() { showToast("已复制" + label + "：" + text); }
     if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(mail).then(done, fallback);
+      navigator.clipboard.writeText(text).then(done, fallback);
     } else { fallback(); }
     function fallback() {
       var ta = doc.createElement("textarea");
-      ta.value = mail;
+      ta.value = text;
       ta.style.position = "fixed";
       ta.style.opacity = "0";
       doc.body.appendChild(ta);
       ta.select();
-      try { doc.execCommand("copy"); done(); } catch (err) { showToast("请手动复制：" + mail); }
+      try { doc.execCommand("copy"); done(); } catch (err) { showToast("请手动复制：" + text); }
       doc.body.removeChild(ta);
     }
-  });
+  }
+  if (copyBtn) {
+    copyBtn.addEventListener("click", function () {
+      copyText("wanyuyang60@gmail.com", "邮箱");
+    });
+  }
+  if (copyPhoneBtn) {
+    copyPhoneBtn.addEventListener("click", function () {
+      copyText("+86-17855303709", "电话");
+    });
+  }
 
   /* ---------------------------------------------------------
      11. 其他
@@ -2317,6 +2589,13 @@
       if (d && d.pv) openPv(doc.getElementById(d.pv));
     });
   }
+
+  [].slice.call(doc.querySelectorAll("[data-pv]")).forEach(function (card) {
+    card.addEventListener("click", function () {
+      var pvId = card.getAttribute("data-pv");
+      if (pvId) openPv(doc.getElementById(pvId));
+    });
+  });
 
   doc.addEventListener("keydown", function (e) {
     if (e.key !== "Escape") return;
